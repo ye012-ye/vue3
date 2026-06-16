@@ -1,0 +1,18 @@
+<template>
+    <div class="app">
+        <count/>
+        <br>
+        <love-talk/>
+    </div>
+</template>
+
+<script lang="ts" setup name="App">
+import Count from './components/Count.vue';
+import LoveTalk from './components/LoveTalk.vue';
+
+
+</script>
+
+<style>
+    
+</style>
