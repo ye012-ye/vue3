@@ -1,0 +1,6 @@
+
+# 提交代码前的操作
+
+pnpm run lint:staged
+
+pnpm run format
